@@ -9,7 +9,7 @@ ARG WG_QUICK_VERSION=1.0.20260223-r0
 # renovate: datasource=repology depName=alpine_3_24/iproute2 versioning=loose
 ARG IPROUTE2_VERSION=7.0.0-r0
 # renovate: datasource=repology depName=alpine_3_24/busybox-extras versioning=loose
-ARG BUSYBOX_EXTRAS_VERSION=1.37.0-r31
+ARG BUSYBOX_EXTRAS_VERSION=1.37.0-r32
 
 RUN apk add --no-cache \
     wireguard-tools-wg-quick="${WG_QUICK_VERSION}" \
