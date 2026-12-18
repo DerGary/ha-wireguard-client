@@ -56,14 +56,15 @@
       ]
     },
     {
-      "description": "Alpine packages pinned as ARG in the Dockerfile, marked with a '# renovate:' comment",
+      "description": "Alpine packages pinned as ARG in the Dockerfile, marked with a '# renovate:' comment. Only the upstream version, the -rN revision is stripped",
       "customType": "regex",
       "managerFilePatterns": [
         "wireguard_client/Dockerfile"
       ],
       "matchStrings": [
         "# renovate: datasource=(?<datasource>\\S+) depName=(?<depName>\\S+) versioning=(?<versioning>\\S+)\\nARG [A-Z0-9_]+=(?<currentValue>\\S+)"
-      ]
+      ],
+      "extractVersionTemplate": "^(?<version>.+?)(-r\\d+)?$"
     }
   ]
 }
