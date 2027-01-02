@@ -6,12 +6,12 @@ FROM ${BUILD_FROM}
 # new app release. The -rN revision is left to apk (~), Alpine drops old
 # revisions and its architectures do not always carry the same one.
 # The repology repo must match the Alpine version of BUILD_FROM.
-# renovate: datasource=repology depName=alpine_3_24/wireguard-tools-wg-quick versioning=loose
+# renovate: datasource=repology depName=alpine_3_25/wireguard-tools-wg-quick versioning=loose
 ARG WG_QUICK_VERSION=1.0.20260223
-# renovate: datasource=repology depName=alpine_3_24/iproute2 versioning=loose
-ARG IPROUTE2_VERSION=7.0.0
-# renovate: datasource=repology depName=alpine_3_24/busybox-extras versioning=loose
-ARG BUSYBOX_EXTRAS_VERSION=1.37.0
+# renovate: datasource=repology depName=alpine_3_25/iproute2 versioning=loose
+ARG IPROUTE2_VERSION=7.3.0
+# renovate: datasource=repology depName=alpine_3_25/busybox-extras versioning=loose
+ARG BUSYBOX_EXTRAS_VERSION=1.38.0
 
 RUN apk add --no-cache \
     wireguard-tools-wg-quick~"${WG_QUICK_VERSION}" \
